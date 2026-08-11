@@ -20,9 +20,15 @@ resolution: workspace
 dependencies:
   flutter:
     sdk: flutter
-  attested_secure_keys_platform_interface: ^0.1.0
-  attested_secure_keys_android: ^0.1.0
-  attested_secure_keys_ios: ^0.1.0
+    
+  attested_secure_keys_platform_interface:
+    path: ../attested_secure_keys_platform_interface
+
+  attested_secure_keys_android:
+    path: ../attested_secure_keys_android
+
+  attested_secure_keys_ios:
+    path: ../attested_secure_keys_ios
 
 dev_dependencies:
   flutter_test:
