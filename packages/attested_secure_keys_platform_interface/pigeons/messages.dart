@@ -69,6 +69,7 @@ enum PgAttestationEncoding { x5cDer, cbor, jwt }
 enum PgIosAccessibility {
   whenUnlockedThisDeviceOnly,
   afterFirstUnlockThisDeviceOnly,
+  whenPasscodeSetThisDeviceOnly
 }
 
 // ---------------------------------------------------------------------------

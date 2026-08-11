@@ -22,10 +22,10 @@ dependencies:
     sdk: flutter
   plugin_platform_interface: ^2.0.2
   crypto: ^3.0.7
-  meta: ^1.17.0 # must stay at the floor flutter_test pins from the SDK (1.17.0); ^1.18.0 excludes it and breaks `pub get`
+  meta: ^1.16.0 # must stay at the floor flutter_test pins from the SDK (1.17.0); ^1.18.0 excludes it and breaks `pub get`
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
-  pigeon: ^27.1.0
+  pigeon: ^26.1.0
