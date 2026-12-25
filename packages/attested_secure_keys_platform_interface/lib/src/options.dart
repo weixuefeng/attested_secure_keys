@@ -70,6 +70,8 @@ enum IosAccessibility {
   /// Readable after the first unlock following boot, never restored to a new
   /// device.
   afterFirstUnlockThisDeviceOnly,
+
+  whenPasscodeSetThisDeviceOnly,
 }
 
 /// iOS-specific generation options. Mirrors `flutter_secure_storage`'s
